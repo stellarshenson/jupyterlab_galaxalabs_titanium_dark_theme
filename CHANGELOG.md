@@ -2,6 +2,12 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## [1.0.67] - 2026-12-03
+
+### Fixed
+
+- Menu group dividers draw the reference divider's colour, the 1px rgb(60, 63, 65) theme border rule, with normal blending, in place of the near-black line that JupyterLab's core `mix-blend-mode: multiply` rule produced
+
 ## [1.0.66] - 2026-11-03
 
 ### Fixed

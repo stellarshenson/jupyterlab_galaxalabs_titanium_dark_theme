@@ -74,3 +74,6 @@ This journal tracks substantive work on documents, diagrams, and documentation c
 
 24. **Task [Short] - PayPal link ignored in link check** (v1.0.66): added `https://www.paypal.com/.*` to `ignore_links` in `.github/workflows/build.yml`<br>
     **Result**: The README PayPal donate link answered 403 to the GitHub runner in the Steel Dark theme; pattern copied from Steel Light.
+
+25. **Task - Menu group dividers drawn as a subtle theme rule** (v1.0.67): application menu group separators rendered almost black<br>
+    **Result**: JupyterLab core draws `.lm-Menu-item[data-type='separator'] > div::after` with `border-top: var(--jp-border-width) solid var(--jp-layout-color2)` and `mix-blend-mode: multiply`, so the separator multiplied into the menu background and rendered almost black. `style/custom.css` now draws it with `var(--jp-border-color2)` and `mix-blend-mode: normal`, the theme's subtle rule colour. Screenshot check: separator sampled rgb(60, 63, 65), expected rgb(60, 63, 65), 9/9 rows match against the rgb(43, 43, 43) menu background; `ACC-MENU-1-DIVIDERS` closed with that evidence.
