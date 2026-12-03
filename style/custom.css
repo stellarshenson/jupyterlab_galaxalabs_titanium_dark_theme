@@ -173,4 +173,11 @@ fix: annoying problem of almost invisible text in stderr */
   border: var(--jp-border-width) solid var(--jp-brand-color1);
 }
 
+/* override - menu separator: core multiplies the line into the menu background,
+   rendering it almost black; draw it in the border colour at normal blending */
+.lm-Menu-item[data-type='separator'] > div::after {
+  border-top: var(--jp-border-width) solid var(--jp-border-color2);
+  mix-blend-mode: normal;
+}
+
 /* EOF */
