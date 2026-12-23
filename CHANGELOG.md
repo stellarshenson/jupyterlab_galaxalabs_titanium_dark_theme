@@ -2,6 +2,16 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## [1.0.69] - 2026-12-23
+
+### Changed
+
+- Upgrade to extension template v4.7.0 and Makefile 1.50
+
+### Fixed
+
+- A terminal in JupyterLab 4.7 shows one scrollbar, the browser's, in place of two side by side: the theme hides the second scrollbar, which the terminal component xterm.js draws itself
+
 ## [1.0.67] - 2026-12-03
 
 ### Fixed
