@@ -180,4 +180,10 @@ fix: annoying problem of almost invisible text in stderr */
   mix-blend-mode: normal;
 }
 
+/* override - terminal: xterm.js 6.1 (JupyterLab 4.7) draws its own scrollbar beside the browser's;
+   hide it, the mouse wheel and Shift+PageUp still scroll the history */
+.xterm .xterm-scrollable-element > .xterm-scrollbar {
+  display: none !important;
+}
+
 /* EOF */
